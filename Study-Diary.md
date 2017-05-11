@@ -1,4 +1,4 @@
-Study Diary(Learning contents)
+Learning contents
 
 - 16th(2017.05.09)
   - Math 8: Optimization basic, SGD(Steepest Gradient Descent), Train Classifier(Learning Rate)
