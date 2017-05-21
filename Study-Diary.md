@@ -1,4 +1,6 @@
 Learning contents
+- 17th(2017.05.20)
+  - Text Mining 1: Basic concept of NLP, POS(Part of speech) tagging, BOW(Bag of Words) encoding, TF-IDF weight, WordCloud
 
 - 16th(2017.05.09)
   - Math 8: Optimization basic, SGD(Steepest Gradient Descent), Train Classifier(Learning Rate)
