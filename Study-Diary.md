@@ -2,7 +2,7 @@ Learning contents
 - 18th(2017.06.03)
   - Data Structure 1: Basic data types and algorithms
   - Bayesian probability: Joint & conditional probability, Bayes' theorem
-  - Latent Dirichelt Allocation: Introduce the concept of LDA, dirichlet distribution, practical example with online blog post
+  - Latent Dirichlet Allocation: Introduce the concept of LDA, dirichlet distribution, practical example with online blog post
 
 - 17th(2017.05.20)
   - Text Mining 1: Basic concept of NLP, POS(Part of speech) tagging, BOW(Bag of Words) encoding, TF-IDF weight, WordCloud
