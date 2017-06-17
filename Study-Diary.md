@@ -3,6 +3,7 @@ Learning contents
   - Kaplan-Meier Survival analysis 2
   - Linear regression with Tensorflow
   - RNN(Recurrent Neural Network) introduction
+
 - 19th(2017.06.11)
   - Data Structure 2: Stack & Queue with Python
   - Kaplan-Meier Survival analysis 1
