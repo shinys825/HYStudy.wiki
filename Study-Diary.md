@@ -1,6 +1,11 @@
 Learning contents
+- 19th(2017.06.11)
+  - Data Structure 2: Stack & Queue with Python
+  - Kaplan-Meier Survival analysis 1
+  - Optimization: Lagrange Multiplier
+
 - 18th(2017.06.03)
-  - Data Structure 1: Basic data types and algorithms
+  - Data Structure 1: Basic data types and algorithms, Linked list with Python
   - Bayesian probability: Joint & conditional probability, Bayes' theorem
   - Latent Dirichlet Allocation: Introduce the concept of LDA, dirichlet distribution, practical example with online blog post
 
