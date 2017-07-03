@@ -1,7 +1,13 @@
 Learning contents
+- 21th(2017.07.01)
+  - RNN FeedForward, Backpropagation, Gradient Vanishing
+  - Data Structure 3: Binary Search Tree
+  - Tensorflow 2: Iris classification
+
+
 - 20th(2017.06.17)
   - Kaplan-Meier Survival analysis 2
-  - Linear regression with Tensorflow
+  - Tensorflow 1: Linear regression
   - RNN(Recurrent Neural Network) introduction
 
 - 19th(2017.06.11)
