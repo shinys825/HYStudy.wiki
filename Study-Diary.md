@@ -1,6 +1,11 @@
 Learning contents
+- 22th(2017.07.15)
+  - LSTM(Long-Short Term Memory) Structure, FeedForward, Backpropagation.(BPTT)
+  - GAN(Generative Adversarial Networks) Introduction
+
+
 - 21th(2017.07.01)
-  - RNN FeedForward, Backpropagation, Gradient Vanishing
+  - RNN FeedForward, Backpropagation Through Time(BPTT), Gradient Vanishing
   - Data Structure 3: Binary Search Tree
   - Tensorflow 2: Iris classification
 
