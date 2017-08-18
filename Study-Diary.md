@@ -6,7 +6,7 @@ Learning contents
 
 - 24th(2017.07.28)
   - Basic Neural Network Tutorial with Python built-in functions
-  > REF: "신경망 첫걸음: 수포자도 이해하는 신경망 동작 원리와 딥러닝 기초, 한빛미디어")
+    - Ref.: "신경망 첫걸음: 수포자도 이해하는 신경망 동작 원리와 딥러닝 기초, 한빛미디어")
 
 
 - 23th(2017.07.22)
