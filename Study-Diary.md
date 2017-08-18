@@ -1,11 +1,25 @@
 Learning contents
+- 25th(2017.08.05)
+  - Functional Programming 1: Introduction, Tutorial with Scala
+  - RNN 3: Tutorial with Python built-in functions
+
+
+- 24th(2017.07.28)
+  - Basic Neural Network Tutorial with Python built-in functions
+  (REF: "신경망 첫걸음: 수포자도 이해하는 신경망 동작 원리와 딥러닝 기초, 한빛미디어")
+
+
+- 23th(2017.07.22)
+  - GAN 2: Background theory, Tensorflow Tutorial
+
+
 - 22th(2017.07.15)
-  - LSTM(Long-Short Term Memory) Structure, FeedForward, Backpropagation.(BPTT)
-  - GAN(Generative Adversarial Networks) Introduction
+  - LSTM(Long-Short Term Memory) Structure, FeedForward, Backpropagation(BPTT)
+  - GAN(Generative Adversarial Networks) 1: Introduction
 
 
 - 21th(2017.07.01)
-  - RNN FeedForward, Backpropagation Through Time(BPTT), Gradient Vanishing
+  - RNN 2: FeedForward, Backpropagation Through Time(BPTT), Gradient Vanishing
   - Data Structure 3: Binary Search Tree
   - Tensorflow 2: Iris classification
 
@@ -13,7 +27,7 @@ Learning contents
 - 20th(2017.06.17)
   - Kaplan-Meier Survival analysis 2
   - Tensorflow 1: Linear regression
-  - RNN(Recurrent Neural Network) introduction
+  - RNN(Recurrent Neural Network) 1: introduction
 
 - 19th(2017.06.11)
   - Data Structure 2: Stack & Queue with Python
