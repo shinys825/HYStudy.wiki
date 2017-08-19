@@ -19,7 +19,7 @@ Learning contents
 
 
 - 21th(2017.07.01)
-  - RNN 2: FeedForward, Backpropagation Through Time(BPTT), Gradient Vanishing
+  - RNN 2: FeedForward, BPTT(Backpropagation Through Time), Gradient Vanishing
   - Data Structure 3: Binary Search Tree
   - Tensorflow 2: Iris classification
 
