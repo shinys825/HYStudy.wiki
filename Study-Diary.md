@@ -2,11 +2,11 @@ Learning contents
 - 25th(2017.08.05)
   - Functional Programming 1: Introduction, Tutorial with Scala
   - RNN 3: Tutorial with Python built-in functions
-    - Ref.: ["Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)"](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
+    - Ref. ["Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)"](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
 
 - 24th(2017.07.28)
   - Basic Neural Network Tutorial with Python built-in functions
-    - Ref.: "신경망 첫걸음: 수포자도 이해하는 신경망 동작 원리와 딥러닝 기초, 한빛미디어")
+    - Ref. "신경망 첫걸음: 수포자도 이해하는 신경망 동작 원리와 딥러닝 기초, 한빛미디어")
 
 
 - 23th(2017.07.22)
