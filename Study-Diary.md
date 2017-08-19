@@ -14,7 +14,7 @@ Learning contents
 
 
 - 22th(2017.07.15)
-  - LSTM(Long-Short Term Memory) Structure, FeedForward, Backpropagation(BPTT)
+  - LSTM(Long-Short Term Memory) Structure, FeedForward, BPTT(BackpropagationThroughTime)
   - GAN(Generative Adversarial Networks) 1: Introduction
 
 
