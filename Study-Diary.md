@@ -1,6 +1,10 @@
 Learning contents
+- 26th(2017.08.19)
+  - Functional Programming 2(Scala): Tail Recursion, Polymorphism
+  - Decorator Pattern 1(Python)
+
 - 25th(2017.08.05)
-  - Functional Programming 1: Introduction, Tutorial with Scala
+  - Functional Programming 1(Scala): Introduction, Basic functions tutorial
   - RNN 3: Tutorial with Python built-in functions
     - Ref. ["Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)"](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
 
