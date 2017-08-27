@@ -1,7 +1,10 @@
 Learning contents
+- 27th(2017.08.27)
+  - Functional Programming 3(Scala): Curry
+  - Decorator Pattern 2(Python): Class decorator, Practical application
 - 26th(2017.08.19)
   - Functional Programming 2(Scala): Tail Recursion, Polymorphism
-  - Decorator Pattern 1(Python)
+  - Decorator Pattern 1(Python): Introduction
   - Conference Review: PyCon 2017, KIISS(Korea Intelligent Information System Society) 2017 Spring Conference
 
 - 25th(2017.08.05)
