@@ -1,6 +1,6 @@
 Learning contents
 - 27th(2017.08.27)
-  - Functional Programming 3(Scala): Curry
+  - Functional Programming 3(Scala): Curry, Lambda function, Literal
   - Decorator Pattern 2(Python): Class decorator, Practical application
 - 26th(2017.08.19)
   - Functional Programming 2(Scala): Tail Recursion, Polymorphism
