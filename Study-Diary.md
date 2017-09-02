@@ -1,7 +1,12 @@
 Learning contents
+- 28th(2017.09.02)
+  - Functional Programming 4(Scala): Functional Data Structure, Pattern Matching
+  - Decorator Pattern 3(Python): ClassMethod, StaticMethod, Practical application
+
 - 27th(2017.08.27)
-  - Functional Programming 3(Scala): Curry, Lambda function, Literal
+  - Functional Programming 3(Scala): Curry, Function Literal
   - Decorator Pattern 2(Python): Class decorator, Practical application
+
 - 26th(2017.08.19)
   - Functional Programming 2(Scala): Tail Recursion, Polymorphism
   - Decorator Pattern 1(Python): Introduction
