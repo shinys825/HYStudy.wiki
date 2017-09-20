@@ -1,6 +1,11 @@
 Learning contents
+
+- 29th(2017.09.16)
+  - Functional Programming 5(Scala): Pattern Matching 2, Small Exercises
+  - Case Study: Convert NLP problem to VSM problem with Word Embedding
+
 - 28th(2017.09.02)
-  - Functional Programming 4(Scala): Functional Data Structure, Pattern Matching
+  - Functional Programming 4(Scala): Functional Data Structure, Pattern Matching 1
   - Decorator Pattern 3(Python): ClassMethod, StaticMethod, Practical application
 
 - 27th(2017.08.27)
@@ -95,6 +100,7 @@ Learning contents
   - Math 2: Linear algebra - system of equations, inverse matrix
   - Big O notation
   - Basic principle of image processing, and shared some cases
+
 - 9.5th(2017.03.22)
   - Dataframe handling 1: Pandas basic command
   - Matplotlib practice(draw histogram)
